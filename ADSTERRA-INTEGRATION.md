@@ -1,6 +1,6 @@
 # Adsterra integration — intentionally not activated
 
-The current release contains reserved, hidden ad containers only. No Adsterra publisher ID, zone ID, or advertising script has been invented or installed. The former unverified `bauval.org` references have been removed.
+The current release contains reserved, hidden ad containers only. No Adsterra publisher ID, zone ID, or advertising script has been invented or installed. All legacy/unverified `bauval.org` advertising references have been removed from the active website files.
 
 ## Reserved placements
 
