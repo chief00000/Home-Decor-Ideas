@@ -146,3 +146,30 @@ html[dir="rtl"] .daily-palette{border-left:0;border-right:2px solid var(--clay);
 :root[data-theme="dark"] .skip-link { background:#fff; color:#111; }
 @media(max-width:1000px){.site-header{gap:10px}.theme-toggle{padding-inline:8px}}
 @media(max-width:640px){.theme-toggle{min-height:34px;font-size:10px}.theme-toggle-label{display:none}.site-header{flex-wrap:wrap}}
+
+
+/* Adsterra 160x300 placement */
+.ad-slot-160x300 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 330px;
+  padding: 16px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.ad-slot-160x300[hidden] { display: none !important; }
+.ad-slot-160x300 .ad-slot-content {
+  width: 160px;
+  min-width: 160px;
+  min-height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.ad-slot-160x300 iframe {
+  max-width: 100%;
+  border: 0;
+}
